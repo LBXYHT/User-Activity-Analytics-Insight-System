@@ -1,0 +1,602 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D9ADACD52EEE1D740037678F /* FocusDeskApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9ADACD42EEE1D740037678F /* FocusDeskApp.swift */; };
+		D9ADACD72EEE1D740037678F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9ADACD62EEE1D740037678F /* ContentView.swift */; };
+		D9ADACD92EEE1D750037678F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D9ADACD82EEE1D750037678F /* Assets.xcassets */; };
+		D9ADACDC2EEE1D750037678F /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D9ADACDB2EEE1D750037678F /* Preview Assets.xcassets */; };
+		D9ADACDE2EEE1D750037678F /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9ADACDD2EEE1D750037678F /* Persistence.swift */; };
+		D9ADACE12EEE1D750037678F /* FocusDesk.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = D9ADACDF2EEE1D750037678F /* FocusDesk.xcdatamodeld */; };
+		D9ADACEC2EEE1D750037678F /* FocusDeskTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9ADACEB2EEE1D750037678F /* FocusDeskTests.swift */; };
+		D9ADACF62EEE1D750037678F /* FocusDeskUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9ADACF52EEE1D750037678F /* FocusDeskUITests.swift */; };
+		D9ADACF82EEE1D750037678F /* FocusDeskUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9ADACF72EEE1D750037678F /* FocusDeskUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D9ADACE82EEE1D750037678F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D9ADACC92EEE1D740037678F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D9ADACD02EEE1D740037678F;
+			remoteInfo = FocusDesk;
+		};
+		D9ADACF22EEE1D750037678F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D9ADACC92EEE1D740037678F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D9ADACD02EEE1D740037678F;
+			remoteInfo = FocusDesk;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D9ADACD12EEE1D740037678F /* FocusDesk.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FocusDesk.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D9ADACD42EEE1D740037678F /* FocusDeskApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusDeskApp.swift; sourceTree = "<group>"; };
+		D9ADACD62EEE1D740037678F /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D9ADACD82EEE1D750037678F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D9ADACDB2EEE1D750037678F /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		D9ADACDD2EEE1D750037678F /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		D9ADACE02EEE1D750037678F /* FocusDesk.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = FocusDesk.xcdatamodel; sourceTree = "<group>"; };
+		D9ADACE22EEE1D750037678F /* FocusDesk.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = FocusDesk.entitlements; sourceTree = "<group>"; };
+		D9ADACE72EEE1D750037678F /* FocusDeskTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FocusDeskTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D9ADACEB2EEE1D750037678F /* FocusDeskTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusDeskTests.swift; sourceTree = "<group>"; };
+		D9ADACF12EEE1D750037678F /* FocusDeskUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FocusDeskUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D9ADACF52EEE1D750037678F /* FocusDeskUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusDeskUITests.swift; sourceTree = "<group>"; };
+		D9ADACF72EEE1D750037678F /* FocusDeskUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusDeskUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D9ADACCE2EEE1D740037678F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9ADACE42EEE1D750037678F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9ADACEE2EEE1D750037678F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D9ADACC82EEE1D740037678F = {
+			isa = PBXGroup;
+			children = (
+				D9ADACD32EEE1D740037678F /* FocusDesk */,
+				D9ADACEA2EEE1D750037678F /* FocusDeskTests */,
+				D9ADACF42EEE1D750037678F /* FocusDeskUITests */,
+				D9ADACD22EEE1D740037678F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D9ADACD22EEE1D740037678F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D9ADACD12EEE1D740037678F /* FocusDesk.app */,
+				D9ADACE72EEE1D750037678F /* FocusDeskTests.xctest */,
+				D9ADACF12EEE1D750037678F /* FocusDeskUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D9ADACD32EEE1D740037678F /* FocusDesk */ = {
+			isa = PBXGroup;
+			children = (
+				D9ADACD42EEE1D740037678F /* FocusDeskApp.swift */,
+				D9ADACD62EEE1D740037678F /* ContentView.swift */,
+				D9ADACD82EEE1D750037678F /* Assets.xcassets */,
+				D9ADACDD2EEE1D750037678F /* Persistence.swift */,
+				D9ADACE22EEE1D750037678F /* FocusDesk.entitlements */,
+				D9ADACDF2EEE1D750037678F /* FocusDesk.xcdatamodeld */,
+				D9ADACDA2EEE1D750037678F /* Preview Content */,
+			);
+			path = FocusDesk;
+			sourceTree = "<group>";
+		};
+		D9ADACDA2EEE1D750037678F /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				D9ADACDB2EEE1D750037678F /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		D9ADACEA2EEE1D750037678F /* FocusDeskTests */ = {
+			isa = PBXGroup;
+			children = (
+				D9ADACEB2EEE1D750037678F /* FocusDeskTests.swift */,
+			);
+			path = FocusDeskTests;
+			sourceTree = "<group>";
+		};
+		D9ADACF42EEE1D750037678F /* FocusDeskUITests */ = {
+			isa = PBXGroup;
+			children = (
+				D9ADACF52EEE1D750037678F /* FocusDeskUITests.swift */,
+				D9ADACF72EEE1D750037678F /* FocusDeskUITestsLaunchTests.swift */,
+			);
+			path = FocusDeskUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D9ADACD02EEE1D740037678F /* FocusDesk */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D9ADACFB2EEE1D750037678F /* Build configuration list for PBXNativeTarget "FocusDesk" */;
+			buildPhases = (
+				D9ADACCD2EEE1D740037678F /* Sources */,
+				D9ADACCE2EEE1D740037678F /* Frameworks */,
+				D9ADACCF2EEE1D740037678F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FocusDesk;
+			productName = FocusDesk;
+			productReference = D9ADACD12EEE1D740037678F /* FocusDesk.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D9ADACE62EEE1D750037678F /* FocusDeskTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D9ADACFE2EEE1D750037678F /* Build configuration list for PBXNativeTarget "FocusDeskTests" */;
+			buildPhases = (
+				D9ADACE32EEE1D750037678F /* Sources */,
+				D9ADACE42EEE1D750037678F /* Frameworks */,
+				D9ADACE52EEE1D750037678F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D9ADACE92EEE1D750037678F /* PBXTargetDependency */,
+			);
+			name = FocusDeskTests;
+			productName = FocusDeskTests;
+			productReference = D9ADACE72EEE1D750037678F /* FocusDeskTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D9ADACF02EEE1D750037678F /* FocusDeskUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D9ADAD012EEE1D750037678F /* Build configuration list for PBXNativeTarget "FocusDeskUITests" */;
+			buildPhases = (
+				D9ADACED2EEE1D750037678F /* Sources */,
+				D9ADACEE2EEE1D750037678F /* Frameworks */,
+				D9ADACEF2EEE1D750037678F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D9ADACF32EEE1D750037678F /* PBXTargetDependency */,
+			);
+			name = FocusDeskUITests;
+			productName = FocusDeskUITests;
+			productReference = D9ADACF12EEE1D750037678F /* FocusDeskUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D9ADACC92EEE1D740037678F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					D9ADACD02EEE1D740037678F = {
+						CreatedOnToolsVersion = 14.3.1;
+					};
+					D9ADACE62EEE1D750037678F = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = D9ADACD02EEE1D740037678F;
+					};
+					D9ADACF02EEE1D750037678F = {
+						CreatedOnToolsVersion = 14.3.1;
+						TestTargetID = D9ADACD02EEE1D740037678F;
+					};
+				};
+			};
+			buildConfigurationList = D9ADACCC2EEE1D740037678F /* Build configuration list for PBXProject "FocusDesk" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D9ADACC82EEE1D740037678F;
+			productRefGroup = D9ADACD22EEE1D740037678F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D9ADACD02EEE1D740037678F /* FocusDesk */,
+				D9ADACE62EEE1D750037678F /* FocusDeskTests */,
+				D9ADACF02EEE1D750037678F /* FocusDeskUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D9ADACCF2EEE1D740037678F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D9ADACDC2EEE1D750037678F /* Preview Assets.xcassets in Resources */,
+				D9ADACD92EEE1D750037678F /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9ADACE52EEE1D750037678F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9ADACEF2EEE1D750037678F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D9ADACCD2EEE1D740037678F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D9ADACDE2EEE1D750037678F /* Persistence.swift in Sources */,
+				D9ADACE12EEE1D750037678F /* FocusDesk.xcdatamodeld in Sources */,
+				D9ADACD72EEE1D740037678F /* ContentView.swift in Sources */,
+				D9ADACD52EEE1D740037678F /* FocusDeskApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9ADACE32EEE1D750037678F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D9ADACEC2EEE1D750037678F /* FocusDeskTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9ADACED2EEE1D750037678F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D9ADACF82EEE1D750037678F /* FocusDeskUITestsLaunchTests.swift in Sources */,
+				D9ADACF62EEE1D750037678F /* FocusDeskUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D9ADACE92EEE1D750037678F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D9ADACD02EEE1D740037678F /* FocusDesk */;
+			targetProxy = D9ADACE82EEE1D750037678F /* PBXContainerItemProxy */;
+		};
+		D9ADACF32EEE1D750037678F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D9ADACD02EEE1D740037678F /* FocusDesk */;
+			targetProxy = D9ADACF22EEE1D750037678F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D9ADACF92EEE1D750037678F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.3;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D9ADACFA2EEE1D750037678F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.3;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		D9ADACFC2EEE1D750037678F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FocusDesk/FocusDesk.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FocusDesk/Preview Content\"";
+				DEVELOPMENT_TEAM = LQPY5YSZHF;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.viegotest.FocusDesk;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D9ADACFD2EEE1D750037678F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = FocusDesk/FocusDesk.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"FocusDesk/Preview Content\"";
+				DEVELOPMENT_TEAM = LQPY5YSZHF;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.viegotest.FocusDesk;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		D9ADACFF2EEE1D750037678F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LQPY5YSZHF;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.viegotest.FocusDeskTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FocusDesk.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FocusDesk";
+			};
+			name = Debug;
+		};
+		D9ADAD002EEE1D750037678F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LQPY5YSZHF;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.3;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.viegotest.FocusDeskTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/FocusDesk.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/FocusDesk";
+			};
+			name = Release;
+		};
+		D9ADAD022EEE1D750037678F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LQPY5YSZHF;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.viegotest.FocusDeskUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = FocusDesk;
+			};
+			name = Debug;
+		};
+		D9ADAD032EEE1D750037678F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LQPY5YSZHF;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.viegotest.FocusDeskUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = FocusDesk;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D9ADACCC2EEE1D740037678F /* Build configuration list for PBXProject "FocusDesk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D9ADACF92EEE1D750037678F /* Debug */,
+				D9ADACFA2EEE1D750037678F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D9ADACFB2EEE1D750037678F /* Build configuration list for PBXNativeTarget "FocusDesk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D9ADACFC2EEE1D750037678F /* Debug */,
+				D9ADACFD2EEE1D750037678F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D9ADACFE2EEE1D750037678F /* Build configuration list for PBXNativeTarget "FocusDeskTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D9ADACFF2EEE1D750037678F /* Debug */,
+				D9ADAD002EEE1D750037678F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D9ADAD012EEE1D750037678F /* Build configuration list for PBXNativeTarget "FocusDeskUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D9ADAD022EEE1D750037678F /* Debug */,
+				D9ADAD032EEE1D750037678F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		D9ADACDF2EEE1D750037678F /* FocusDesk.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				D9ADACE02EEE1D750037678F /* FocusDesk.xcdatamodel */,
+			);
+			currentVersion = D9ADACE02EEE1D750037678F /* FocusDesk.xcdatamodel */;
+			path = FocusDesk.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = D9ADACC92EEE1D740037678F /* Project object */;
+}
