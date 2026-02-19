@@ -11,6 +11,7 @@
 		D90E50EC2F1703C800AB7BA2 /* RefreshModeToggle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90E50EB2F1703C800AB7BA2 /* RefreshModeToggle.swift */; };
 		D90E50EE2F17786800AB7BA2 /* InsightRefreshStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90E50ED2F17786800AB7BA2 /* InsightRefreshStorage.swift */; };
 		D90E50F02F18570F00AB7BA2 /* InsightCacheStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90E50EF2F18570F00AB7BA2 /* InsightCacheStorage.swift */; };
+		D99725CC2F443AB9003014B2 /* InsightEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D99725CB2F443AB9003014B2 /* InsightEngineTests.swift */; };
 		D999F5C42EF60B60001C2923 /* NotesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5C32EF60B60001C2923 /* NotesListView.swift */; };
 		D999F5CA2EF6110E001C2923 /* NotesRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5C92EF6110E001C2923 /* NotesRootView.swift */; };
 		D999F5D72EF62517001C2923 /* NotesEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5D52EF62517001C2923 /* NotesEntity+CoreDataClass.swift */; };
@@ -42,8 +43,16 @@
 		D9ADAD132EF05D8B0037678F /* TaskListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9ADAD122EF05D8B0037678F /* TaskListView.swift */; };
 		D9ADAD222EF067A30037678F /* TaskEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9ADAD202EF067A30037678F /* TaskEntity+CoreDataClass.swift */; };
 		D9ADAD232EF067A30037678F /* TaskEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9ADAD212EF067A30037678F /* TaskEntity+CoreDataProperties.swift */; };
+		D9EAFE5C2F395D9B00E06FF2 /* activeStreakInsightBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9EAFE5B2F395D9B00E06FF2 /* activeStreakInsightBuilder.swift */; };
+		D9EAFE5E2F39608F00E06FF2 /* InsightBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9EAFE5D2F39608F00E06FF2 /* InsightBuilder.swift */; };
+		D9EAFE602F3964FF00E06FF2 /* inActiveStreakInsightBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9EAFE5F2F3964FF00E06FF2 /* inActiveStreakInsightBuilder.swift */; };
+		D9EAFE622F396FEC00E06FF2 /* timeOfDayHabitInsightBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9EAFE612F396FEC00E06FF2 /* timeOfDayHabitInsightBuilder.swift */; };
+		D9EAFE642F39706F00E06FF2 /* mostProductiveDayBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9EAFE632F39706F00E06FF2 /* mostProductiveDayBuilder.swift */; };
+		D9EAFE662F39720E00E06FF2 /* activityChangeBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9EAFE652F39720E00E06FF2 /* activityChangeBuilder.swift */; };
+		D9EAFE682F397CA100E06FF2 /* backloggedTaskBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9EAFE672F397CA100E06FF2 /* backloggedTaskBuilder.swift */; };
 		D9F92F832F22EAE000F073FF /* InsightRangeMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9F92F822F22EAE000F073FF /* InsightRangeMode.swift */; };
 		D9F92F852F23E42F00F073FF /* RangeModeToggle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9F92F842F23E42F00F073FF /* RangeModeToggle.swift */; };
+		D9F92F892F2D0AAD00F073FF /* InsightDisplayRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9F92F882F2D0AAD00F073FF /* InsightDisplayRule.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -68,6 +77,7 @@
 		D90E50EB2F1703C800AB7BA2 /* RefreshModeToggle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RefreshModeToggle.swift; sourceTree = "<group>"; };
 		D90E50ED2F17786800AB7BA2 /* InsightRefreshStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightRefreshStorage.swift; sourceTree = "<group>"; };
 		D90E50EF2F18570F00AB7BA2 /* InsightCacheStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightCacheStorage.swift; sourceTree = "<group>"; };
+		D99725CB2F443AB9003014B2 /* InsightEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightEngineTests.swift; sourceTree = "<group>"; };
 		D999F5C32EF60B60001C2923 /* NotesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesListView.swift; sourceTree = "<group>"; };
 		D999F5C92EF6110E001C2923 /* NotesRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesRootView.swift; sourceTree = "<group>"; };
 		D999F5D52EF62517001C2923 /* NotesEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotesEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
@@ -103,8 +113,16 @@
 		D9ADAD122EF05D8B0037678F /* TaskListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskListView.swift; sourceTree = "<group>"; };
 		D9ADAD202EF067A30037678F /* TaskEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TaskEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
 		D9ADAD212EF067A30037678F /* TaskEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TaskEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
+		D9EAFE5B2F395D9B00E06FF2 /* activeStreakInsightBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = activeStreakInsightBuilder.swift; sourceTree = "<group>"; };
+		D9EAFE5D2F39608F00E06FF2 /* InsightBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightBuilder.swift; sourceTree = "<group>"; };
+		D9EAFE5F2F3964FF00E06FF2 /* inActiveStreakInsightBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = inActiveStreakInsightBuilder.swift; sourceTree = "<group>"; };
+		D9EAFE612F396FEC00E06FF2 /* timeOfDayHabitInsightBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = timeOfDayHabitInsightBuilder.swift; sourceTree = "<group>"; };
+		D9EAFE632F39706F00E06FF2 /* mostProductiveDayBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = mostProductiveDayBuilder.swift; sourceTree = "<group>"; };
+		D9EAFE652F39720E00E06FF2 /* activityChangeBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = activityChangeBuilder.swift; sourceTree = "<group>"; };
+		D9EAFE672F397CA100E06FF2 /* backloggedTaskBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = backloggedTaskBuilder.swift; sourceTree = "<group>"; };
 		D9F92F822F22EAE000F073FF /* InsightRangeMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightRangeMode.swift; sourceTree = "<group>"; };
 		D9F92F842F23E42F00F073FF /* RangeModeToggle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RangeModeToggle.swift; sourceTree = "<group>"; };
+		D9F92F882F2D0AAD00F073FF /* InsightDisplayRule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightDisplayRule.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -135,9 +153,9 @@
 		D999F5DD2EFF647C001C2923 /* Stats */ = {
 			isa = PBXGroup;
 			children = (
+				D9EAFE5A2F38210500E06FF2 /* Insight */,
 				D999F5DE2EFF64A6001C2923 /* StatsView.swift */,
 				D999F5E02EFFADF3001C2923 /* StatsCalculator.swift */,
-				D999F5E92F0338C4001C2923 /* InsightEngine.swift */,
 				D999F5ED2F07764C001C2923 /* CoreDataActivityAggregator.swift */,
 			);
 			path = Stats;
@@ -243,6 +261,7 @@
 			isa = PBXGroup;
 			children = (
 				D9ADACEB2EEE1D750037678F /* FocusDeskTests.swift */,
+				D99725CB2F443AB9003014B2 /* InsightEngineTests.swift */,
 			);
 			path = FocusDeskTests;
 			sourceTree = "<group>";
@@ -313,6 +332,22 @@
 				D999F5E62F0332BA001C2923 /* PersistenceModel */,
 			);
 			path = Models;
+			sourceTree = "<group>";
+		};
+		D9EAFE5A2F38210500E06FF2 /* Insight */ = {
+			isa = PBXGroup;
+			children = (
+				D999F5E92F0338C4001C2923 /* InsightEngine.swift */,
+				D9F92F882F2D0AAD00F073FF /* InsightDisplayRule.swift */,
+				D9EAFE5D2F39608F00E06FF2 /* InsightBuilder.swift */,
+				D9EAFE5B2F395D9B00E06FF2 /* activeStreakInsightBuilder.swift */,
+				D9EAFE5F2F3964FF00E06FF2 /* inActiveStreakInsightBuilder.swift */,
+				D9EAFE612F396FEC00E06FF2 /* timeOfDayHabitInsightBuilder.swift */,
+				D9EAFE632F39706F00E06FF2 /* mostProductiveDayBuilder.swift */,
+				D9EAFE652F39720E00E06FF2 /* activityChangeBuilder.swift */,
+				D9EAFE672F397CA100E06FF2 /* backloggedTaskBuilder.swift */,
+			);
+			path = Insight;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -448,6 +483,8 @@
 				D9ADAD132EF05D8B0037678F /* TaskListView.swift in Sources */,
 				D999F5F82F10D9C8001C2923 /* InsightDisplayMode.swift in Sources */,
 				D9ADACDE2EEE1D750037678F /* Persistence.swift in Sources */,
+				D9EAFE682F397CA100E06FF2 /* backloggedTaskBuilder.swift in Sources */,
+				D9EAFE602F3964FF00E06FF2 /* inActiveStreakInsightBuilder.swift in Sources */,
 				D999F5FB2F11C16A001C2923 /* InsightModeToggle.swift in Sources */,
 				D9F92F852F23E42F00F073FF /* RangeModeToggle.swift in Sources */,
 				D9ADACE12EEE1D750037678F /* FocusDesk.xcdatamodeld in Sources */,
@@ -455,6 +492,7 @@
 				D999F5E12EFFADF3001C2923 /* StatsCalculator.swift in Sources */,
 				D9ADAD062EEE253D0037678F /* SidebarView.swift in Sources */,
 				D999F5E52F032348001C2923 /* DailyActiveSummary.swift in Sources */,
+				D9EAFE662F39720E00E06FF2 /* activityChangeBuilder.swift in Sources */,
 				D999F5EA2F0338C4001C2923 /* InsightEngine.swift in Sources */,
 				D999F5DF2EFF64A6001C2923 /* StatsView.swift in Sources */,
 				D9ADAD0D2EEE2A770037678F /* SidebarItem.swift in Sources */,
@@ -465,14 +503,19 @@
 				D999F5E32F031F82001C2923 /* StatsInsight.swift in Sources */,
 				D9ADAD232EF067A30037678F /* TaskEntity+CoreDataProperties.swift in Sources */,
 				D999F5EE2F07764C001C2923 /* CoreDataActivityAggregator.swift in Sources */,
+				D9F92F892F2D0AAD00F073FF /* InsightDisplayRule.swift in Sources */,
 				D999F5F02F0F30EF001C2923 /* Weekday.swift in Sources */,
+				D9EAFE5C2F395D9B00E06FF2 /* activeStreakInsightBuilder.swift in Sources */,
 				D999F5D82EF62517001C2923 /* NotesEntity+CoreDataProperties.swift in Sources */,
 				D9ADACD72EEE1D740037678F /* RootView.swift in Sources */,
 				D999F5C42EF60B60001C2923 /* NotesListView.swift in Sources */,
 				D999F5EC2F0774B7001C2923 /* TimeRange.swift in Sources */,
 				D999F5CA2EF6110E001C2923 /* NotesRootView.swift in Sources */,
 				D999F5D72EF62517001C2923 /* NotesEntity+CoreDataClass.swift in Sources */,
+				D9EAFE642F39706F00E06FF2 /* mostProductiveDayBuilder.swift in Sources */,
 				D90E50EA2F1477D900AB7BA2 /* InsightRefreshMode.swift in Sources */,
+				D9EAFE5E2F39608F00E06FF2 /* InsightBuilder.swift in Sources */,
+				D9EAFE622F396FEC00E06FF2 /* timeOfDayHabitInsightBuilder.swift in Sources */,
 				D9ADACD52EEE1D740037678F /* FocusDeskApp.swift in Sources */,
 				D999F5DC2EF78C01001C2923 /* NoteDetailPlaceholderView.swift in Sources */,
 				D999F5DA2EF78355001C2923 /* NoteDetailView.swift in Sources */,
@@ -484,6 +527,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D99725CC2F443AB9003014B2 /* InsightEngineTests.swift in Sources */,
 				D9ADACEC2EEE1D750037678F /* FocusDeskTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -637,7 +681,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"FocusDesk/Preview Content\"";
 				DEVELOPMENT_TEAM = LQPY5YSZHF;
-				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -664,7 +708,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"FocusDesk/Preview Content\"";
 				DEVELOPMENT_TEAM = LQPY5YSZHF;
-				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
@@ -685,6 +729,7 @@
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = LQPY5YSZHF;
@@ -704,6 +749,7 @@
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = LQPY5YSZHF;

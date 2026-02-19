@@ -46,6 +46,8 @@ struct StatsView: View {
         StatsCalculator(context: viewContext, rangeMode: rangeMode)
     }
     
+    
+    // Swift UI 展示层，只负责订阅结果并展示
     var body: some View {
         
         ScrollView {
@@ -99,7 +101,7 @@ struct StatsView: View {
             // 先从缓存中恢复 insights 数据
             loadCachedInsights()
             
-            // 通过判断逻辑简历幂等防护，保证不需要刷新时触发的 task 不会执行刷新逻辑
+            // 通过判断逻辑建立幂等防护，保证不需要刷新时触发的 task 不会执行刷新逻辑
             if shouldRefreshInsights() {
                 startLoadInsights()
             }
@@ -107,6 +109,9 @@ struct StatsView: View {
     }
     
     // UI 更新安全
+    // 分析：Stats/Insight 的刷新是一个 “有依赖，有取消需求，需要和 SwiftUI 状态安全交互的异步流程”
+    // 使用 async/await，保证可读性，任务取消，错误处理，结构化并发
+    // 不使用 基于队列调度任务的GCD，因为管理成本会急速上升
     @MainActor
     private func loadInsights() async {
         
