@@ -75,6 +75,7 @@ struct TaskListView: View {
                 // 给按钮添加辅助说明
                 .help("Add Task")
                 .keyboardShortcut("n", modifiers: [.command])
+                .accessibilityIdentifier("add_task_button")
             }
         }
         .onTapGesture {
@@ -170,6 +171,7 @@ struct TaskRow: View {
                     .foregroundColor(task.isCompleted ? .green : .secondary)
             }
             .buttonStyle(.plain)
+            .accessibilityIdentifier("task_toggle_button")
             
             // 绑定 draftTitle 而不是 core data 字段，保证输入不会引发数据库更新 / 列表刷新
             TextField("Task Title", text: $draftTitle)
@@ -189,12 +191,14 @@ struct TaskRow: View {
                         Text(task.wrappedTitle)
                             .strikethrough(task.isCompleted)
                             .frame(maxWidth: .infinity, alignment: .leading)
+                        .accessibilityIdentifier("task_title")
                     }
                 }
                 // 提交草稿修改
                 .onSubmit {
                     onCommitEdit(draftTitle)
                 }
+                .accessibilityIdentifier("task_input_field")
 
             Spacer()
         }
@@ -216,6 +220,7 @@ struct TaskRow: View {
                 Label("Delete", systemImage: "trash")
             }
             .keyboardShortcut("d", modifiers: [.command])
+            .accessibilityIdentifier("delete_button")
         }
         // 进入编辑态自动聚焦
         .onChange(of: editingTaskID) { newValue in

@@ -52,5 +52,8 @@ struct PersistenceController {
             }
         })
         container.viewContext.automaticallyMergesChangesFromParent = true
+        
+        // 调用数据迁移方法
+        // migrateIfNeeded()
     }
 }

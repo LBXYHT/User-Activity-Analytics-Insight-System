@@ -13,9 +13,26 @@ struct CoreDataActivityAggregator: ActivityAggregator {
     // 整体时间窗口聚合方式是 时间窗口裁剪 + 统一时间语义 + 按天归并
     
     let context: NSManagedObjectContext
-    let calendar = Calendar.current
-    
     let rangeMode: InsightRangeMode
+    
+    // 环境变量
+    // calendar 的作用：1.把时间归一到“天”的程度 2.做日期加减 3. 计算 weekday
+    // let calendar = Calendar.current
+    let calendar: Calendar
+    let now: Date
+    
+    // 手写 init 构造器，保持 context 和 rangeMode 性质不变，加入更灵活的 calendar 和 Date() 的初始化
+    init (
+        context: NSManagedObjectContext,
+        rangeMode: InsightRangeMode,
+        calendar: Calendar = .current,
+        now: Date = Date()
+    ) {
+        self.context = context
+        self.rangeMode = rangeMode
+        self.calendar = calendar
+        self.now = now
+    }
     
     
     func last7DaysSummary() -> [DailyActivitySummary] {
@@ -29,7 +46,7 @@ struct CoreDataActivityAggregator: ActivityAggregator {
         var buckets: [Date: DailyActivitySummaryBuilder] = [:]
         
         // 初始化计算开始日期，往前推 rangeMode-1 天
-        let today = calendar.startOfDay(for: Date())
+        let today = calendar.startOfDay(for: now)
         guard let startDate = calendar.date(byAdding: .day, value: -rangeMode.rawValue+1, to: today) else {
             return buckets.keys.sorted().compactMap {
                 buckets[$0]?.build()
@@ -37,6 +54,13 @@ struct CoreDataActivityAggregator: ActivityAggregator {
         }
         
         guard let endDate = calendar.date(byAdding: .day, value: 1, to: today) else {
+            return buckets.keys.sorted().compactMap {
+                buckets[$0]?.build()
+            }
+        }
+        
+        // 用于统计未完成任务的两天前时间戳
+        guard let twoDaysAgo = calendar.date(byAdding: .day, value: -2, to: today) else {
             return buckets.keys.sorted().compactMap {
                 buckets[$0]?.build()
             }
@@ -83,11 +107,12 @@ struct CoreDataActivityAggregator: ActivityAggregator {
         }
         
         // 计算 inCompleted task
+        // 修正：未完成任务的统计依据不应该是 completedAt，应该用 createdAt
         let taskRequest1 = NSFetchRequest<NSManagedObject>(entityName: "TaskEntity")
         taskRequest1.predicate = NSPredicate(
-            format: "isCompleted == false AND completedAt > %@ AND completedAt < %@",
+            format: "isCompleted == false AND createdAt > %@ AND createdAt < %@",
             startDate as NSDate,
-            endDate as NSDate
+            twoDaysAgo as NSDate
         )
         
         let tasks1: [NSManagedObject]
@@ -100,11 +125,11 @@ struct CoreDataActivityAggregator: ActivityAggregator {
         
         // 把统计到的未完成任务放进每一天的桶里
         for task in tasks1 {
-            guard let completedAt = task.value(forKey: "completedAt") as? Date else {
+            guard let createdAt = task.value(forKey: "createdAt") as? Date else {
                 continue
             }
             
-            let day = calendar.startOfDay(for: completedAt)
+            let day = calendar.startOfDay(for: createdAt)
             guard var builder = buckets[day] else {
                 continue
             }
@@ -116,20 +141,51 @@ struct CoreDataActivityAggregator: ActivityAggregator {
         }
         
         
+        // 架构更新部分，新增 EditEvent 以及聚合层统计 EditEvent 逻辑
+        // 由于 coredata 持久化数据只保存一次事件，对应一个 note 一天内发生了一次或多次修改，那么只关心在时间窗口内的 EditEvent 数量即可
+        
+        
+        let noteEventRequest = NSFetchRequest<EditEvent>(entityName: "EditEvent")
+        noteEventRequest.predicate = NSPredicate(
+            format: "timestamp >= %@ AND timestamp < %@",
+            startDate as NSDate,
+            endDate as NSDate
+        )
+        
+        let events: [EditEvent]
+        do {
+            events = try context.fetch(noteEventRequest)
+        } catch {
+            print("Failed to generate note events: \(error)")
+            return []
+        }
+        
+        for event in events {
+            
+            guard let ts = event.timestamp else {
+                continue
+            }
+            
+            let day = calendar.startOfDay(for: ts)
+            buckets[day]?.editCount += 1
+        }
+        
         
         // 计算 updated note
         // 创建一个 Core Data 的“查询请求”，
         // 用来从持久化存储中 fetch 名为 "NoteEntity" 的实体，
         // 并告诉编译器：fetch 出来的对象类型是 NSManagedObject
-        let noteRequest = NSFetchRequest<NSManagedObject>(entityName: "NotesEntity")
+        
+        // 更新 fetch 逻辑，拉取没有 event 记录的note
+        let noteRequest = NSFetchRequest<NotesEntity>(entityName: "NotesEntity")
         noteRequest.predicate = NSPredicate(
-            format: "updatedAt > %@ AND updatedAt < %@",
+            format: "editEvents.@count == 0 AND updatedAt >= %@ AND updatedAt < %@",
             startDate as NSDate,
             endDate as NSDate
         )
         
         // 根据 NotesEntity 设定条件到上下文中发出请求查找
-        let notes: [NSManagedObject]
+        let notes: [NotesEntity]
         do {
             // 得到一系列 NSManagedObject 数据，因为前面 noteRequest 被声明为 NSFetchRequest<NSManagedObject>
             notes = try context.fetch(noteRequest)
@@ -141,7 +197,7 @@ struct CoreDataActivityAggregator: ActivityAggregator {
         // 按时间对桶中数据计算
         for note in notes {
             // 对于每个在时间范围内的 note，按照 updateAt 时间放在对应的桶里
-            guard let updatedAt = note.value(forKey: "updatedAt") as? Date else {
+            guard let updatedAt = note.updatedAt else {
                 continue
             }
             

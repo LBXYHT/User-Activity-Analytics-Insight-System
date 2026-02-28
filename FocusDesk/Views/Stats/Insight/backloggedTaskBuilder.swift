@@ -14,19 +14,12 @@ struct backloggedTaskBuilder: InsightBuilder {
     // 新增 insight2，目标是未完成任务的提醒，输出创建3天以上但未完成的任务数量
     func build() -> StatsInsight? {
         
-        let calendar = Calendar.current
-        let today = calendar.startOfDay(for: Date())
-        guard let threeDaysAgo = calendar.date(byAdding: .day, value: -2, to: today) else {
-            return nil
-        }
-        
         var delay = 0
         
         for day in days.reversed() {
-            guard day.date < threeDaysAgo else {
-                continue
-            }
             
+            // 在统计时就只统计三天前的未完成任务这样的有效数据，减少时间比较和过滤逻辑在这里的使用，以便可以直接通过统计传入的 Domain Model 来进行结果生成
+            print("\(day.date) has \(day.delayCount) delay(s)")
             delay += day.delayCount
             
         }

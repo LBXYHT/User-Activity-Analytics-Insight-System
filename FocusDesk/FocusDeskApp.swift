@@ -9,7 +9,15 @@ import SwiftUI
 
 @main
 struct FocusDeskApp: App {
-    let persistenceController = PersistenceController.shared
+    
+    // let persistenceController = PersistenceController.shared
+    let persistenceController: PersistenceController
+    
+    init() {
+        let isUITesting = ProcessInfo.processInfo.arguments.contains("-uiTesting")
+        
+        persistenceController = PersistenceController(inMemory: isUITesting)
+    }
 
     var body: some Scene {
         WindowGroup {

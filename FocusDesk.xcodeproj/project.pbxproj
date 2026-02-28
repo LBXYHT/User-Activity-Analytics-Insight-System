@@ -11,11 +11,12 @@
 		D90E50EC2F1703C800AB7BA2 /* RefreshModeToggle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90E50EB2F1703C800AB7BA2 /* RefreshModeToggle.swift */; };
 		D90E50EE2F17786800AB7BA2 /* InsightRefreshStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90E50ED2F17786800AB7BA2 /* InsightRefreshStorage.swift */; };
 		D90E50F02F18570F00AB7BA2 /* InsightCacheStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = D90E50EF2F18570F00AB7BA2 /* InsightCacheStorage.swift */; };
+		D97553FC2F47E671009B9419 /* NotesEntity+Extension.swift in Sources */ = {isa = PBXBuildFile; fileRef = D97553FB2F47E671009B9419 /* NotesEntity+Extension.swift */; };
+		D97553FE2F4A660D009B9419 /* DataMigration.swift in Sources */ = {isa = PBXBuildFile; fileRef = D97553FD2F4A660D009B9419 /* DataMigration.swift */; };
+		D97554002F525B5F009B9419 /* AggregatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D97553FF2F525B5F009B9419 /* AggregatorTests.swift */; };
 		D99725CC2F443AB9003014B2 /* InsightEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D99725CB2F443AB9003014B2 /* InsightEngineTests.swift */; };
 		D999F5C42EF60B60001C2923 /* NotesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5C32EF60B60001C2923 /* NotesListView.swift */; };
 		D999F5CA2EF6110E001C2923 /* NotesRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5C92EF6110E001C2923 /* NotesRootView.swift */; };
-		D999F5D72EF62517001C2923 /* NotesEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5D52EF62517001C2923 /* NotesEntity+CoreDataClass.swift */; };
-		D999F5D82EF62517001C2923 /* NotesEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5D62EF62517001C2923 /* NotesEntity+CoreDataProperties.swift */; };
 		D999F5DA2EF78355001C2923 /* NoteDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5D92EF78355001C2923 /* NoteDetailView.swift */; };
 		D999F5DC2EF78C01001C2923 /* NoteDetailPlaceholderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5DB2EF78C01001C2923 /* NoteDetailPlaceholderView.swift */; };
 		D999F5DF2EFF64A6001C2923 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5DE2EFF64A6001C2923 /* StatsView.swift */; };
@@ -25,7 +26,6 @@
 		D999F5EA2F0338C4001C2923 /* InsightEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5E92F0338C4001C2923 /* InsightEngine.swift */; };
 		D999F5EC2F0774B7001C2923 /* TimeRange.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5EB2F0774B7001C2923 /* TimeRange.swift */; };
 		D999F5EE2F07764C001C2923 /* CoreDataActivityAggregator.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5ED2F07764C001C2923 /* CoreDataActivityAggregator.swift */; };
-		D999F5F02F0F30EF001C2923 /* Weekday.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5EF2F0F30EF001C2923 /* Weekday.swift */; };
 		D999F5F52F10CF36001C2923 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5F42F10CF36001C2923 /* SettingsView.swift */; };
 		D999F5F82F10D9C8001C2923 /* InsightDisplayMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5F72F10D9C8001C2923 /* InsightDisplayMode.swift */; };
 		D999F5FB2F11C16A001C2923 /* InsightModeToggle.swift in Sources */ = {isa = PBXBuildFile; fileRef = D999F5FA2F11C16A001C2923 /* InsightModeToggle.swift */; };
@@ -77,11 +77,12 @@
 		D90E50EB2F1703C800AB7BA2 /* RefreshModeToggle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RefreshModeToggle.swift; sourceTree = "<group>"; };
 		D90E50ED2F17786800AB7BA2 /* InsightRefreshStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightRefreshStorage.swift; sourceTree = "<group>"; };
 		D90E50EF2F18570F00AB7BA2 /* InsightCacheStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightCacheStorage.swift; sourceTree = "<group>"; };
+		D97553FB2F47E671009B9419 /* NotesEntity+Extension.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotesEntity+Extension.swift"; sourceTree = "<group>"; };
+		D97553FD2F4A660D009B9419 /* DataMigration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataMigration.swift; sourceTree = "<group>"; };
+		D97553FF2F525B5F009B9419 /* AggregatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AggregatorTests.swift; sourceTree = "<group>"; };
 		D99725CB2F443AB9003014B2 /* InsightEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightEngineTests.swift; sourceTree = "<group>"; };
 		D999F5C32EF60B60001C2923 /* NotesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesListView.swift; sourceTree = "<group>"; };
 		D999F5C92EF6110E001C2923 /* NotesRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotesRootView.swift; sourceTree = "<group>"; };
-		D999F5D52EF62517001C2923 /* NotesEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotesEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
-		D999F5D62EF62517001C2923 /* NotesEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotesEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
 		D999F5D92EF78355001C2923 /* NoteDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteDetailView.swift; sourceTree = "<group>"; };
 		D999F5DB2EF78C01001C2923 /* NoteDetailPlaceholderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteDetailPlaceholderView.swift; sourceTree = "<group>"; };
 		D999F5DE2EFF64A6001C2923 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
@@ -91,7 +92,6 @@
 		D999F5E92F0338C4001C2923 /* InsightEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightEngine.swift; sourceTree = "<group>"; };
 		D999F5EB2F0774B7001C2923 /* TimeRange.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeRange.swift; sourceTree = "<group>"; };
 		D999F5ED2F07764C001C2923 /* CoreDataActivityAggregator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataActivityAggregator.swift; sourceTree = "<group>"; };
-		D999F5EF2F0F30EF001C2923 /* Weekday.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Weekday.swift; sourceTree = "<group>"; };
 		D999F5F42F10CF36001C2923 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		D999F5F72F10D9C8001C2923 /* InsightDisplayMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightDisplayMode.swift; sourceTree = "<group>"; };
 		D999F5FA2F11C16A001C2923 /* InsightModeToggle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InsightModeToggle.swift; sourceTree = "<group>"; };
@@ -164,10 +164,9 @@
 		D999F5E62F0332BA001C2923 /* PersistenceModel */ = {
 			isa = PBXGroup;
 			children = (
-				D999F5D52EF62517001C2923 /* NotesEntity+CoreDataClass.swift */,
-				D999F5D62EF62517001C2923 /* NotesEntity+CoreDataProperties.swift */,
 				D9ADAD202EF067A30037678F /* TaskEntity+CoreDataClass.swift */,
 				D9ADAD212EF067A30037678F /* TaskEntity+CoreDataProperties.swift */,
+				D97553FB2F47E671009B9419 /* NotesEntity+Extension.swift */,
 			);
 			path = PersistenceModel;
 			sourceTree = "<group>";
@@ -178,7 +177,6 @@
 				D999F5E22F031F82001C2923 /* StatsInsight.swift */,
 				D999F5E42F032348001C2923 /* DailyActiveSummary.swift */,
 				D999F5EB2F0774B7001C2923 /* TimeRange.swift */,
-				D999F5EF2F0F30EF001C2923 /* Weekday.swift */,
 			);
 			path = DomainModel;
 			sourceTree = "<group>";
@@ -262,6 +260,7 @@
 			children = (
 				D9ADACEB2EEE1D750037678F /* FocusDeskTests.swift */,
 				D99725CB2F443AB9003014B2 /* InsightEngineTests.swift */,
+				D97553FF2F525B5F009B9419 /* AggregatorTests.swift */,
 			);
 			path = FocusDeskTests;
 			sourceTree = "<group>";
@@ -319,6 +318,7 @@
 			isa = PBXGroup;
 			children = (
 				D9ADACDD2EEE1D750037678F /* Persistence.swift */,
+				D97553FD2F4A660D009B9419 /* DataMigration.swift */,
 			);
 			path = Persistence;
 			sourceTree = "<group>";
@@ -504,14 +504,13 @@
 				D9ADAD232EF067A30037678F /* TaskEntity+CoreDataProperties.swift in Sources */,
 				D999F5EE2F07764C001C2923 /* CoreDataActivityAggregator.swift in Sources */,
 				D9F92F892F2D0AAD00F073FF /* InsightDisplayRule.swift in Sources */,
-				D999F5F02F0F30EF001C2923 /* Weekday.swift in Sources */,
 				D9EAFE5C2F395D9B00E06FF2 /* activeStreakInsightBuilder.swift in Sources */,
-				D999F5D82EF62517001C2923 /* NotesEntity+CoreDataProperties.swift in Sources */,
+				D97553FE2F4A660D009B9419 /* DataMigration.swift in Sources */,
 				D9ADACD72EEE1D740037678F /* RootView.swift in Sources */,
 				D999F5C42EF60B60001C2923 /* NotesListView.swift in Sources */,
+				D97553FC2F47E671009B9419 /* NotesEntity+Extension.swift in Sources */,
 				D999F5EC2F0774B7001C2923 /* TimeRange.swift in Sources */,
 				D999F5CA2EF6110E001C2923 /* NotesRootView.swift in Sources */,
-				D999F5D72EF62517001C2923 /* NotesEntity+CoreDataClass.swift in Sources */,
 				D9EAFE642F39706F00E06FF2 /* mostProductiveDayBuilder.swift in Sources */,
 				D90E50EA2F1477D900AB7BA2 /* InsightRefreshMode.swift in Sources */,
 				D9EAFE5E2F39608F00E06FF2 /* InsightBuilder.swift in Sources */,
@@ -528,6 +527,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				D99725CC2F443AB9003014B2 /* InsightEngineTests.swift in Sources */,
+				D97554002F525B5F009B9419 /* AggregatorTests.swift in Sources */,
 				D9ADACEC2EEE1D750037678F /* FocusDeskTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

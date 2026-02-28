@@ -112,6 +112,8 @@ struct NoteDetailView: View {
         note.content = noteContent
         note.updatedAt = Date()
         
+        note.recordEditEventIfNeeded(in: viewContext)
+        
         do {
             // 持久化
             try viewContext.save()
