@@ -25,55 +25,69 @@ final class InsightBuilderTest: XCTestCase {
         let summaries = [
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -6, to: today)!,
-                editCount: 3,
-                delayCount: 1,
                 completedCount: 2,
-                editTimeBuckets: [.evening: 3]
+                delayCount: 1,
+                editCount: 3,
+                editTimeBuckets: [.evening: 3],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -5, to: today)!,
-                editCount: 2,
-                delayCount: 0,
                 completedCount: 0,
+                delayCount: 0,
+                editCount: 2,
                 editTimeBuckets: [
                     .morning: 1,
-                    .evening: 2
-                ]
+                    .evening: 1
+                ],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -4, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 1,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -3, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 0,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -2, to: today)!,
-                editCount: 1,
-                delayCount: 0,
                 completedCount: 1,
-                editTimeBuckets: [.evening: 1]
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [.evening: 1],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -1, to: today)!,
-                editCount: 3,
-                delayCount: 0,
                 completedCount: 1,
-                editTimeBuckets: [.evening: 3]
+                delayCount: 0,
+                editCount: 3,
+                editTimeBuckets: [.evening: 3],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: today,
-                editCount: 1,
-                delayCount: 0,
                 completedCount: 1,
-                editTimeBuckets: [.evening: 1]
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [.evening: 1],
+                multiEditCount: 0,
+                inTimeCount: 0
             )
         ]
 
@@ -96,55 +110,69 @@ final class InsightBuilderTest: XCTestCase {
         let summaries = [
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -6, to: today)!,
-                editCount: 3,
-                delayCount: 1,
                 completedCount: 2,
-                editTimeBuckets: [.evening: 3]
+                delayCount: 1,
+                editCount: 3,
+                editTimeBuckets: [.evening: 3],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -5, to: today)!,
-                editCount: 2,
-                delayCount: 0,
                 completedCount: 0,
+                delayCount: 0,
+                editCount: 2,
                 editTimeBuckets: [
                     .morning: 1,
-                    .evening: 2
-                ]
+                    .evening: 1
+                ],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -4, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 1,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -3, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 0,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -2, to: today)!,
-                editCount: 1,
-                delayCount: 0,
                 completedCount: 1,
-                editTimeBuckets: [.evening: 1]
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [.evening: 1],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -1, to: today)!,
-                editCount: 3,
-                delayCount: 0,
                 completedCount: 1,
-                editTimeBuckets: [.evening: 3]
+                delayCount: 0,
+                editCount: 3,
+                editTimeBuckets: [.evening: 3],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: today,
-                editCount: 1,
-                delayCount: 0,
                 completedCount: 1,
-                editTimeBuckets: [.evening: 1]
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [.evening: 1],
+                multiEditCount: 0,
+                inTimeCount: 0
             )
         ]
         
@@ -167,52 +195,66 @@ final class InsightBuilderTest: XCTestCase {
         let summaries = [
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -6, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 0,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -5, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 0,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -4, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 1,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -3, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 0,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -2, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 0,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -1, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 0,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: today,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 0,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             )
         ]
         
@@ -235,52 +277,66 @@ final class InsightBuilderTest: XCTestCase {
         let summaries = [
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -6, to: today)!,
-                editCount: 6,
-                delayCount: 1,
                 completedCount: 2,
-                editTimeBuckets: [.evening: 6]
+                delayCount: 1,
+                editCount: 6,
+                editTimeBuckets: [.evening: 6],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -5, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 0,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -4, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 1,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -3, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 0,
-                editTimeBuckets: [:]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -2, to: today)!,
-                editCount: 1,
-                delayCount: 0,
                 completedCount: 1,
-                editTimeBuckets: [.evening: 1]
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [.evening: 1],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: calendar.date(byAdding: .day, value: -1, to: today)!,
-                editCount: 0,
-                delayCount: 0,
                 completedCount: 1,
-                editTimeBuckets: [.evening: 0]
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [.evening: 0],
+                multiEditCount: 0,
+                inTimeCount: 0
             ),
             DailyActivitySummary(
                 date: today,
-                editCount: 1,
-                delayCount: 0,
                 completedCount: 1,
-                editTimeBuckets: [.evening: 1]
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [.evening: 1],
+                multiEditCount: 0,
+                inTimeCount: 0
             )
         ]
         
@@ -349,6 +405,258 @@ final class InsightBuilderTest: XCTestCase {
         
         XCTAssertEqual(events.count, 1)
         XCTAssertEqual(events.first?.timestamp, note.updatedAt)
+        
+    }
+    
+    // 验证统计多次编辑的 note 数量 insight 功能
+    func testMultiEdit() {
+        
+        // 构造 Domain Model
+        let calendar = Calendar.current
+        let today = calendar.startOfDay(for: Date())
+
+        let summaries = [
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -6, to: today)!,
+                completedCount: 0,
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 0
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -5, to: today)!,
+                completedCount: 0,
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 0
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -4, to: today)!,
+                completedCount: 1,
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 0
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -3, to: today)!,
+                completedCount: 0,
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 0
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -2, to: today)!,
+                completedCount: 0,
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 0
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -1, to: today)!,
+                completedCount: 0,
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 0
+            ),
+            DailyActivitySummary(
+                date: today,
+                completedCount: 0,
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 0
+            )
+        ]
+        
+        let builder = multipleEditNotes(days: summaries)
+        
+        let insight = builder.build()
+        
+        XCTAssertNotNil(insight)
+        XCTAssertEqual(insight?.priority, 5)
+        XCTAssertEqual(insight?.level, .info)
+        XCTAssertEqual(insight?.message, "Your have 3 multiple-editted notes recently. Keep your pace on taking notes.")
+        
+    }
+    
+    // inTimeTasksInsight 单元测试
+    func testInTimeTasks() {
+        
+        // 构造 Domain Model
+        let calendar = Calendar.current
+        let today = calendar.startOfDay(for: Date())
+
+        let summaries = [
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -6, to: today)!,
+                completedCount: 1,
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 1
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -5, to: today)!,
+                completedCount: 1,
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 1
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -4, to: today)!,
+                completedCount: 1,
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 0
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -3, to: today)!,
+                completedCount: 0,
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 0
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -2, to: today)!,
+                completedCount: 2,
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 2
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -1, to: today)!,
+                completedCount: 0,
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 0
+            ),
+            DailyActivitySummary(
+                date: today,
+                completedCount: 1,
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 1
+            )
+        ]
+        
+        let builder = inTimeTasksInsight(days: summaries)
+        
+        let insight = builder.build()
+        
+        XCTAssertNotNil(insight)
+        XCTAssertEqual(insight?.level, .positive)
+        XCTAssertEqual(insight?.priority, 7)
+        XCTAssertEqual(insight?.message, "Well Done! You have many tasks finished in time!")
+        
+    }
+    
+    
+    func testBalancedWorkflow() {
+        
+        // 构造 Domain Model
+        let calendar = Calendar.current
+        let today = calendar.startOfDay(for: Date())
+
+        let summaries = [
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -6, to: today)!,
+                completedCount: 1,
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 1
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -5, to: today)!,
+                completedCount: 1,
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 1
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -4, to: today)!,
+                completedCount: 1,
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 0
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -3, to: today)!,
+                completedCount: 0,
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 0
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -2, to: today)!,
+                completedCount: 2,
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 2
+            ),
+            DailyActivitySummary(
+                date: calendar.date(byAdding: .day, value: -1, to: today)!,
+                completedCount: 0,
+                delayCount: 0,
+                editCount: 1,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 0
+            ),
+            DailyActivitySummary(
+                date: today,
+                completedCount: 1,
+                delayCount: 0,
+                editCount: 0,
+                editTimeBuckets: [:],
+                multiEditCount: 3,
+                inTimeCount: 1
+            )
+        ]
+        
+        let builder = balancedWorkflow(days: summaries)
+        
+        let insight = builder.build()
+        
+        XCTAssertNotNil(insight)
+        XCTAssertEqual(insight?.level, .positive);
+        XCTAssertEqual(insight?.priority, 8);
+        XCTAssertEqual(insight?.message, "You maintained a steady and balanced workflow throughout the period.");
         
     }
 }

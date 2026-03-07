@@ -28,7 +28,10 @@ struct insightEngine {
             timeOfDayHabitInsightBuilder(days: sorted),
             mostProductiveDayBuilder(days: sorted),
             activityChangeBuilder(days: sorted),
-            backloggedTaskBuilder(days: sorted)
+            backloggedTaskBuilder(days: sorted),
+            multipleEditNotes(days: sorted),
+            inTimeTasksInsight(days: sorted),
+            balancedWorkflow(days: sorted)
         ]
         
         // 以上 builders 获取的是构造 insight 的对象，但不会自动执行计算、统计逻辑

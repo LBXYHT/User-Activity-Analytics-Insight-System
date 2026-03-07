@@ -19,7 +19,7 @@ struct backloggedTaskBuilder: InsightBuilder {
         for day in days.reversed() {
             
             // 在统计时就只统计三天前的未完成任务这样的有效数据，减少时间比较和过滤逻辑在这里的使用，以便可以直接通过统计传入的 Domain Model 来进行结果生成
-            print("\(day.date) has \(day.delayCount) delay(s)")
+            // print("\(day.date) has \(day.delayCount) delay(s)")
             delay += day.delayCount
             
         }

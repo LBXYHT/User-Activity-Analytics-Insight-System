@@ -10,10 +10,12 @@ import CoreData
 struct DailyActivitySummary {
     
     let date: Date
-    let editCount: Int
-    let delayCount: Int
     let completedCount: Int
+    let delayCount: Int
+    let editCount: Int
     let editTimeBuckets: [TimeRange: Int]
+    let multiEditCount: Int
+    let inTimeCount: Int
     
 }
 

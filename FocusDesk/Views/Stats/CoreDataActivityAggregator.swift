@@ -91,6 +91,7 @@ struct CoreDataActivityAggregator: ActivityAggregator {
         
         // 把统计到的完成的任务放到完成日期对应的桶里
         for task in tasks {
+            
             guard let completedAt = task.value(forKey: "completedAt") as? Date else {
                 continue
             }
@@ -167,7 +168,18 @@ struct CoreDataActivityAggregator: ActivityAggregator {
             }
             
             let day = calendar.startOfDay(for: ts)
-            buckets[day]?.editCount += 1
+            guard var builder = buckets[day] else {
+                continue
+            }
+            
+            builder.editCount += 1
+            
+            // 更新桶中桶，也就是时间段计数
+            let tr = timeRangeTrans(for: ts, calendar: calendar)
+            builder.editTimeBuckets[tr, default: 0] += 1
+            // print("\(tr) has one event")
+            
+            buckets[day] = builder
         }
         
         
@@ -216,6 +228,82 @@ struct CoreDataActivityAggregator: ActivityAggregator {
             
         }
         
+        
+        // 统计关联多个 EditEvent 的 note 数量
+        let multiNoteRequest = NSFetchRequest<NotesEntity>(entityName: "NotesEntity")
+        multiNoteRequest.predicate = NSPredicate(
+            format: "editEvents.@count > 1 AND updatedAt >= %@ AND updatedAt < %@",
+            startDate as NSDate,
+            endDate as NSDate
+        )
+        
+        let multiNotes: [NotesEntity]
+        do {
+            // core data fetch，获取被编辑多次（体现为在多天进行编辑）的 note
+            multiNotes = try context.fetch(multiNoteRequest)
+        } catch {
+            print("Failed to generate Multi-editEvents notes: \(error)")
+            return []
+        }
+        
+        // print(multiNotes.count)
+        
+        // 根据 multiNotes.count 设置 summary 属性
+        // 可能的可优化点：分析 count 是否需要分天统计，还是只需要时间窗口内的 count 就行，目前看是只需要总和，所以直接给每一天的 summary 都给一样的值，最后在获取值时 从任意一天获取即可
+        for offset in 0..<7 {
+            
+            guard let day = calendar.date(byAdding: .day, value: -offset, to: today) else {
+                continue
+            }
+            guard var builder = buckets[day] else {
+                continue
+            }
+            
+            builder.multiEditCount = multiNotes.count
+            buckets[day] = builder
+            
+        }
+        
+        
+        // 统计一天内完成的 task 数量，inTimeCount
+        let oneday: TimeInterval = 24 * 60 * 60
+        let inTimeTaskRequest = NSFetchRequest<TaskEntity>(entityName: "TaskEntity")
+        inTimeTaskRequest.predicate = NSPredicate(
+            format: "completedAt != nil AND completedAt > %@ AND completedAt < %@ AND completedAt <= createdAt + %f",
+            startDate as NSDate,
+            endDate as NSDate,
+            oneday
+        )
+        
+        let inTimeTasks: [TaskEntity]
+        do {
+            // fetch
+            inTimeTasks = try context.fetch(inTimeTaskRequest)
+            
+        } catch {
+            print("Failed to generate inTime tasks: \(error)")
+            return []
+        }
+        
+        for task in inTimeTasks {
+            
+            // 这里在重构TaskEntity 后需要修改
+            guard let completedAt = task.value(forKey: "completedAt") as? Date else {
+                continue
+            }
+            
+            let day = calendar.startOfDay(for: completedAt)
+            guard var builder = buckets[day] else {
+                continue
+            }
+            
+            builder.inTimeCount += 1
+            
+            buckets[day] = builder
+            
+        }
+        
+        
         // 输出，升序
         // 按 key 排序 buckets，对每个 key 找到对应的 bucket，尝试把它 build 成结果模型，
         // 丢弃 build 失败的项，最终返回一个有序数组
@@ -253,14 +341,18 @@ struct DailyActivitySummaryBuilder {
     var delayCount: Int = 0
     var completedCount: Int = 0
     var editTimeBuckets: [TimeRange: Int] = [:]
+    var multiEditCount: Int = 0
+    var inTimeCount: Int = 0
 
     func build() -> DailyActivitySummary {
         DailyActivitySummary(
             date: date,
-            editCount: editCount,
-            delayCount: delayCount,
             completedCount: completedCount,
-            editTimeBuckets: editTimeBuckets
+            delayCount: delayCount,
+            editCount: editCount,
+            editTimeBuckets: editTimeBuckets,
+            multiEditCount: multiEditCount,
+            inTimeCount: inTimeCount
         )
     }
 }
